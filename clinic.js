@@ -1,7 +1,7 @@
 // この入口の設定（みずたにクリニック）。make_site.py が作る。手で直さない。
 // 公開してよい publishable key だけを書く（秘密の鍵は書かない）
 window.CLINIC={
-  key:'mizutani', name:'みずたにクリニック', short:'みずたに',
+  key:'mizutani', name:'みずたにクリニック', official:'烏丸今出川みずたに呼吸器内科・外科クリニック', short:'みずたに',
   root:'https://fuku2916.github.io/hukubase-mizutani/',
   sbUrl:'https://krgkvtvjxcwprozbsprn.supabase.co',
   sbKey:'sb_publishable_jKo78teU58cfGNlYhjpVeg_11Ay9MRK',
